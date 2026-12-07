@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { InteractiveNvlWrapper } from "@neo4j-nvl/react";
-import { Node, Relationship } from "@neo4j-nvl/base";
+import type { Node, Relationship } from "@neo4j-nvl/base";
 
 export const App = () => {
   const [nodes, setNodes] = useState<Node[]>([

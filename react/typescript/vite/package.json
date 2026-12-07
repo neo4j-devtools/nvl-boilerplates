@@ -6,15 +6,15 @@
     "build": "vite build"
   },
   "devDependencies": {
-    "@types/react": "^19.0.12",
-    "@types/react-dom": "^19.0.4",
-    "typescript": "^5.8.2",
-    "vite": "^5.4.9"
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
   },
   "dependencies": {
     "@neo4j-nvl/base": "2.1.2",
     "@neo4j-nvl/react": "2.1.2",
-    "react": "^19.1.1",
-    "react-dom": "^19.1.1"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }
