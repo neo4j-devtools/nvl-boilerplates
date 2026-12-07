@@ -10,7 +10,7 @@ export default defineConfig({
         '@neo4j-nvl/layout-workers > bin-pack',
         '@neo4j-nvl/layout-workers > graphlib'
       ],
-      esbuildOptions: {
+      rolldownOptions: {
         target: 'es2020'
       }
     }

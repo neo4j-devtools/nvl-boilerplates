@@ -4,6 +4,7 @@
     "module": "nodenext",
     "strict": true,
     "skipLibCheck": true,
+    "rootDir": "src",
     "outDir": "lib"
   },
   "include": ["src"]

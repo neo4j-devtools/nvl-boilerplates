@@ -5,6 +5,7 @@
     "strict": true,
     "jsx": "react",
     "skipLibCheck": true,
+    "rootDir": "src",
     "outDir": "lib"
   },
   "include": ["src"]

@@ -6,11 +6,11 @@
     "build": "vite build"
   },
   "devDependencies": {
-    "typescript": "^5.8.2",
-    "vite": "^5.4.9"
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
   },
   "dependencies": {
-    "@neo4j-nvl/base": "2.1.1",
-    "@neo4j-nvl/interaction-handlers": "2.1.1"
+    "@neo4j-nvl/base": "2.1.2",
+    "@neo4j-nvl/interaction-handlers": "2.1.2"
   }
 }
