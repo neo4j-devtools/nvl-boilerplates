@@ -12,8 +12,8 @@
     "@angular/compiler": "^22.3.2",
     "@angular/core": "^22.3.2",
     "@angular/platform-browser": "^22.3.2",
-    "@neo4j-nvl/base": "2.1.1",
-    "@neo4j-nvl/interaction-handlers": "2.1.1",
+    "@neo4j-nvl/base": "2.1.2",
+    "@neo4j-nvl/interaction-handlers": "2.1.2",
     "rxjs": "~7.8.2",
     "zone.js": "~0.16.3"
   },

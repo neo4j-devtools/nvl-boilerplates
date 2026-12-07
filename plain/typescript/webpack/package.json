@@ -17,7 +17,7 @@
     "webpack-dev-server": "^6.1.0"
   },
   "dependencies": {
-    "@neo4j-nvl/base": "2.1.1",
-    "@neo4j-nvl/interaction-handlers": "2.1.1"
+    "@neo4j-nvl/base": "2.1.2",
+    "@neo4j-nvl/interaction-handlers": "2.1.2"
   }
 }
